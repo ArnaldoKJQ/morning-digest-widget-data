@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T23:43:33.188Z",
+  "narration": "Morning Brief feed is ready. Publish today's news digest to this file to see stories in the Android app.",
+  "durationSeconds": 12,
+  "audioUrl": null,
+  "stories": [
+    {
+      "category": "Setup",
+      "title": "Morning Brief feed connected",
+      "summary": "This is a setup placeholder. Replace it with your verified daily news stories and narration."
+    }
+  ]
+}
