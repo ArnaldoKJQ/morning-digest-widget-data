@@ -1,29 +1,54 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T00:10:00Z",
-  "narration": "Morning Brief for Wednesday, December 16. In NetSuite, the December 2026.2 monthly release adds recurring calendar event support through REST web services, outbound HTTPS access for approved custom tools, and a path to upgrade existing SuiteScript entry-point files to SuiteScript 2.1. In Malaysia, the Inland Revenue Board will make appointment of tax agents through MyTax mandatory from July 1, 2027. In business and markets, US stocks fell on December 15 as concerns over AI investment returns, inflation and interest rates weighed on technology shares; Oracle rose after stronger results. Globally, the G20 exposed different approaches to AI governance: the United States is open to safeguards with China but rejects a broad global regime, while European leaders favour stronger coordinated rules.",
-  "durationSeconds": 54,
+  "generatedAt": "2026-12-16T00:19:43Z",
+  "narration": "Morning Brief for Wednesday, December 16. Google AI Studio now lets eligible users publish up to ten free apps and adds Firestore data editing and app analytics. Microsoft says Copilot has passed eighty million weekly commercial users, including free and paid users. AWS added controls to redact sensitive data, block unsafe outputs and interrupt agent responses. OpenAI is proposing a US regulator for powerful AI systems, with inspection and safety-checkpoint powers. Nvidia has paused shipments of several export-compliant AI chips to China; the reason and duration remain unclear. In Malaysia, the Senate passed the Food Amendment Bill to strengthen food-safety enforcement. The Air Force is conducting tactical flight training around Bertam from December sixteen ahead of this weekend's carnival; residents may hear aircraft and small explosions, and drones are prohibited in the affected area. Globally, Russian strikes killed seven in Kyiv and damaged its heating network. Venezuela approved a twenty-seven point six-eight billion US dollar budget for twenty twenty-seven, thirty-nine percent above this year's budget.",
+  "durationSeconds": 66,
   "audioUrl": null,
   "stories": [
     {
-      "category": "NetSuite",
-      "title": "NetSuite 2026.2 December release adds REST calendar events and SuiteScript tool controls",
-      "summary": "Oracle's December monthly release adds REST Web Services support for creating and updating recurring calendar events, outbound HTTPS requests from custom tools through administrator-approved URL declarations, and the ability to replace existing SuiteScript 1.0 entry-point files with SuiteScript 2.1 code. Availability depends on account upgrade and feature eligibility."
+      "category": "Tech/AI",
+      "title": "Google AI Studio raises free app publishing limit to 10",
+      "summary": "Google now lets eligible Cloud Starter Tier users publish up to 10 live Cloud Run apps without a billing account. It also adds an in-workspace Firestore data viewer and automatic traffic, error and device analytics. (Google Developers, Dec 15)"
+    },
+    {
+      "category": "Tech/AI",
+      "title": "Microsoft Copilot passes 80 million weekly commercial users",
+      "summary": "A Microsoft executive told staff that Copilot now has more than 80 million commercial weekly active users, over twice the level a year ago. The figure includes both paid and free users. (Bloomberg, Dec 15)"
+    },
+    {
+      "category": "Tech/AI",
+      "title": "AWS adds four content-control effects to Bedrock AgentCore",
+      "summary": "New Guardrails effects can redact sensitive information from agent inputs or outputs, withhold a complete response, or interrupt a streamed response when policy violations are detected. (AWS, Dec 15)"
+    },
+    {
+      "category": "Tech/AI",
+      "title": "OpenAI proposes a US agency to oversee powerful AI systems",
+      "summary": "Sam Altman and Greg Brockman are pitching lawmakers on a federal regulator that could inspect frontier-AI development, set capability limits, require safety checkpoints and pause development when risks are unresolved. Federal action remains uncertain. (AP, Dec 15)"
+    },
+    {
+      "category": "Tech/AI",
+      "title": "Nvidia suspends shipments of several export-compliant AI chips to China",
+      "summary": "Reuters reports Nvidia has paused China shipments of four products, including L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December RTX Pro 5500 shipments. The reason and duration are unclear; the move comes amid heightened US export-control scrutiny. (Reuters, Dec 15)"
     },
     {
       "category": "Malaysia",
-      "title": "MyTax appointments for tax agents become mandatory from July 2027",
-      "summary": "Malaysia's Inland Revenue Board says appointment of tax agents through MyTax will become mandatory from July 1, 2027. Tax practices and businesses should prepare to manage agent authorisations through the portal."
+      "title": "Dewan Negara passes Food (Amendment) Bill 2026",
+      "summary": "The Senate passed amendments to strengthen food-safety controls, raise penalties and expand the Health Director-General's power to publish details of non-compliant food without a court order. MOH is also developing standards for plastic materials that contact food. (Bernama, Dec 15)"
     },
     {
-      "category": "Business/Finance",
-      "title": "US stocks fall as AI spending and rate concerns weigh on markets",
-      "summary": "On December 15, the S&P 500 fell 1.30%, the Dow dropped 1.62% and the Nasdaq lost 0.87% as investors weighed AI investment returns, inflation and interest-rate risks. Oracle gained after upbeat results, while weakness in major technology shares dragged indexes lower."
+      "category": "Malaysia",
+      "title": "RMAF begins tactical flight training around Bertam",
+      "summary": "The exercise runs from Dec 16 ahead of the Penang Civil-Military Cooperation Carnival on Dec 19–20. Residents may hear low-flying aircraft and small explosions; drone flights in the affected area are prohibited. (Bernama, Dec 15)"
     },
     {
       "category": "Global",
-      "title": "G20 highlights divide over global AI rules",
-      "summary": "At the G20, US President Donald Trump rejected a broad global regime for AI but left open the possibility of agreeing safeguards with China. European leaders called for stronger coordinated rules, while China promoted its own international cooperation framework."
+      "title": "Russian strikes kill seven in Kyiv as peace efforts continue",
+      "summary": "Missile strikes killed at least seven people and injured 10, including four children, while damaging part of Kyiv's heating network. Separate attacks hit Dnipro and Kharkiv as a major prisoner exchange proceeded. (Reuters, Dec 15)"
+    },
+    {
+      "category": "Global",
+      "title": "Venezuela approves a US$27.68 billion budget for 2027",
+      "summary": "The budget is 39% higher than the 2026 plan and includes US$11.35 billion in projected oil income. It comes as the government seeks investment and prepares for debt restructuring; official projections put public debt at US$237.5 billion. (Reuters, Dec 15)"
     }
   ]
 }
