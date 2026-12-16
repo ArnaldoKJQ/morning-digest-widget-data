@@ -1,14 +1,29 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T23:43:33.188Z",
-  "narration": "Morning Brief feed is ready. Publish today's news digest to this file to see stories in the Android app.",
-  "durationSeconds": 12,
+  "generatedAt": "2026-12-16T00:10:00Z",
+  "narration": "Morning Brief for Wednesday, December 16. In NetSuite, the December 2026.2 monthly release adds recurring calendar event support through REST web services, outbound HTTPS access for approved custom tools, and a path to upgrade existing SuiteScript entry-point files to SuiteScript 2.1. In Malaysia, the Inland Revenue Board will make appointment of tax agents through MyTax mandatory from July 1, 2027. In business and markets, US stocks fell on December 15 as concerns over AI investment returns, inflation and interest rates weighed on technology shares; Oracle rose after stronger results. Globally, the G20 exposed different approaches to AI governance: the United States is open to safeguards with China but rejects a broad global regime, while European leaders favour stronger coordinated rules.",
+  "durationSeconds": 54,
   "audioUrl": null,
   "stories": [
     {
-      "category": "Setup",
-      "title": "Morning Brief feed connected",
-      "summary": "This is a setup placeholder. Replace it with your verified daily news stories and narration."
+      "category": "NetSuite",
+      "title": "NetSuite 2026.2 December release adds REST calendar events and SuiteScript tool controls",
+      "summary": "Oracle's December monthly release adds REST Web Services support for creating and updating recurring calendar events, outbound HTTPS requests from custom tools through administrator-approved URL declarations, and the ability to replace existing SuiteScript 1.0 entry-point files with SuiteScript 2.1 code. Availability depends on account upgrade and feature eligibility."
+    },
+    {
+      "category": "Malaysia",
+      "title": "MyTax appointments for tax agents become mandatory from July 2027",
+      "summary": "Malaysia's Inland Revenue Board says appointment of tax agents through MyTax will become mandatory from July 1, 2027. Tax practices and businesses should prepare to manage agent authorisations through the portal."
+    },
+    {
+      "category": "Business/Finance",
+      "title": "US stocks fall as AI spending and rate concerns weigh on markets",
+      "summary": "On December 15, the S&P 500 fell 1.30%, the Dow dropped 1.62% and the Nasdaq lost 0.87% as investors weighed AI investment returns, inflation and interest-rate risks. Oracle gained after upbeat results, while weakness in major technology shares dragged indexes lower."
+    },
+    {
+      "category": "Global",
+      "title": "G20 highlights divide over global AI rules",
+      "summary": "At the G20, US President Donald Trump rejected a broad global regime for AI but left open the possibility of agreeing safeguards with China. European leaders called for stronger coordinated rules, while China promoted its own international cooperation framework."
     }
   ]
 }
