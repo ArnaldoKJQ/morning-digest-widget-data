@@ -1,44 +1,39 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T00:18:34Z",
-  "narration": "Morning Brief for Thursday, December 17. Google agreed to pay a record one billion dollars to settle US Federal Trade Commission claims over Gemini being enabled for children without adequate parental notice and consent. Four US states separately sued major American and Chinese AI developers, seeking independent safety oversight and limits on high-risk model development. Google also began rolling out Immersive Audio Overviews in Gemini Notebook, letting users shape multi-speaker audio presentations from their sources. No significant new NetSuite or Malaysia e-invoice compliance updates were verified. US stocks rallied on December 16, led by semiconductor shares; Micron rose 7.9 percent after an eight-point-five-billion-dollar agreement to supply US-made memory chips to Apple. Malaysia will move required non-citizen travellers' Digital Arrival Card submissions to MyNIISe 2.0 or the NIISe portal from January 1, 2027, adding a health declaration. Indonesian police handed wanted Malaysian suspect Devid Udin to Malaysian police on December 16 in connection with an alleged drug-smuggling syndicate. Argentina's lower house voted to suspend nationwide presidential primaries for one year, a change that could benefit President Javier Milei ahead of the 2027 election.",
-  "durationSeconds": 82,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T00:12:48Z",
+  "narration": "Morning Brief for Friday, December 18. Kazakhstan's digital development ministry, Kazakhtelecom and Boosteroid agreed to build a 100-megawatt AI data centre as part of the country's Data Center Valley programme. Technology stocks rallied sharply, with the Nasdaq 100 up 4.4 percent and Nvidia rising 12 percent; the S&P 500 gained 3.2 percent. In Malaysia, the anti-corruption commission has questioned 20 people in a probe into alleged collusion involving 213 school food supply contracts worth about 1.32 billion ringgit. The government is also considering extending the East Coast Rail Link to Rantau Panjang and the Thai border, with some points agreed in principle. Italy has passed a law barring children under 13 from social media, while 13- and 14-year-olds will need parent-linked accounts. Indonesia's parliament has approved revised criminal rules that could allow hundreds of death-row prisoners to have their sentences commuted.",
+  "durationSeconds": 58,
   "audioUrl": null,
   "stories": [
     {
       "category": "Tech/AI",
-      "title": "Google agrees to record US$1 billion settlement over Gemini access for children",
-      "summary": "The US Federal Trade Commission says Google will pay US$1 billion to settle claims that Gemini and AI-powered Search were enabled for children under 13 without clear parental notice and consent. The proposed order requires a non-AI web-search option for children and parental controls to switch Gemini off. (FTC, Dec 16)"
-    },
-    {
-      "category": "Tech/AI",
-      "title": "Four US states sue major AI developers seeking safety oversight",
-      "summary": "Kentucky, New Mexico, New Hampshire and Rhode Island sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms. They seek independent monitoring and restrictions on developing or releasing high-risk models until safety standards are met. (Reuters, Dec 16)"
-    },
-    {
-      "category": "Tech/AI",
-      "title": "Google begins beta rollout of Immersive Audio Overviews in Gemini Notebook",
-      "summary": "Users can turn notebook sources into customizable multi-speaker audio presentations, steering tone and accents while querying sources and viewing citations during playback. The rollout is starting on web and mobile for eligible users aged 18 and over. (Unite.AI, Dec 16)"
+      "title": "Kazakhstan signs agreement for 100 MW AI data centre with Boosteroid",
+      "summary": "Kazakhstan's AI and Digital Development Ministry, Kazakhtelecom and technology company Boosteroid agreed to develop an approximately 100-megawatt AI data centre under the national Data Center Valley initiative. The project is intended to expand domestic GPU computing capacity and attract international technology investment. (Kursiv, Dec 18)"
     },
     {
       "category": "Business/Finance",
-      "title": "US stocks rebound as chipmakers lead market gains",
-      "summary": "On Dec 16, the S&P 500 rose 1.17% and Nasdaq gained 1.48%; Micron climbed 7.9% after agreeing to an US$8.5 billion deal to produce US-made memory chips for Apple. (Reuters, Dec 16)"
+      "title": "Technology shares rally as AI optimism returns",
+      "summary": "The Nasdaq 100 rose 4.4% and Nvidia gained 12%, while the S&P 500 advanced 3.2% in the latest US session, reversing part of the recent technology-sector sell-off. (Bloomberg via Moneycontrol, Dec 18)"
     },
     {
       "category": "Malaysia",
-      "title": "Malaysia moves required Digital Arrival Card submissions to MyNIISe 2.0 from January 1",
-      "summary": "From Jan 1, 2027, non-citizen travellers who must submit the MDAC will use the MyNIISe 2.0 app or NIISe portal. The process adds a Health Declaration alongside travel information; specified exempt groups need only complete the health section. (Bernama, Dec 16)"
+      "title": "MACC questions 20 witnesses in RM1.32 billion school food tender probe",
+      "summary": "The anti-graft commission is investigating alleged cartel activity or collusion in 213 Education Ministry cooked-food supply contracts worth about RM1.32 billion. Witnesses include ministry officers and participating company owners; investigators are also examining possible competition-law breaches. (The Star/Bernama, Dec 17)"
     },
     {
       "category": "Malaysia",
-      "title": "Indonesia hands wanted Malaysian suspect Devid Udin to Malaysian police",
-      "summary": "Indonesian police transferred Devid Udin to the Royal Malaysia Police on Dec 16 after his arrest in North Kalimantan. He is wanted in an investigation into an alleged syndicate suspected of moving about three tonnes of drugs worth RM156 million through RMAF bases; police say 29 people have been detained so far. (The Star/Bernama, Dec 16)"
+      "title": "Malaysia considers extending ECRL to Rantau Panjang and Thai border",
+      "summary": "The government is planning an extension of the East Coast Rail Link to Rantau Panjang and onward to the Thai border. Communications Minister Fahmi Fadzil said several points have been agreed in principle between Malaysia and Thailand; this remains a plan, not a completed project commitment. (The Star, Dec 17)"
     },
     {
       "category": "Global",
-      "title": "Argentina's lower house votes to suspend presidential primaries for one year",
-      "summary": "Lawmakers approved the suspension by 139 votes to 113 after Senate approval last month. The change removes a nationwide preliminary election ahead of the 2027 presidential race; the government says it will save about US$200 million, while critics say it may favour President Javier Milei. (Reuters, Dec 16)"
+      "title": "Italy passes law restricting social media access for children under 13",
+      "summary": "Italy's parliament approved a ban on social media use by children under 13. Those aged 13 and 14 may use platforms only through accounts linked to a parent's account, with independent accounts allowed from age 15. (AFP, Dec 17)"
+    },
+    {
+      "category": "Global",
+      "title": "Indonesia approves changes that could commute hundreds of death sentences",
+      "summary": "Indonesia's parliament passed revised criminal provisions that create a route for some death-row prisoners to have their sentences commuted. More than 500 people were on death row as of 2025; Indonesia has not carried out an execution since 2016. (Reuters, Dec 17)"
     }
   ]
 }
