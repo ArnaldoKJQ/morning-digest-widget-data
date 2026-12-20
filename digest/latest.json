@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:12:34Z",
-  "narration": "Morning Brief for Saturday, December 19. Nvidia is asking specialist AI cloud providers to screen downstream users of their computing capacity, report suspected export-control breaches and retain screening records. The added checks could lengthen chip procurement. US stocks extended their rebound on Friday, with the S&P 500 up 1.5 percent, the Dow up 1.2 percent and the Nasdaq up 1.9 percent. In Malaysia, the FBM KLCI ended a 13-session losing streak, rising 4.84 points to 1,516.48, although decliners still outnumbered gainers. Malaysia will raise its national cyber threat level from Moderate to Caution on December 24. The National Cyber Security Agency will issue preparedness directives to critical infrastructure operators and expand round-the-clock monitoring. In the Black Sea, three merchant ships were struck by drones near Romania. One captain remained missing and Romania scrambled six fighter jets after drones breached its airspace. France's 2027 budget cleared its final parliamentary hurdle after the government survived four no-confidence votes, easing immediate political uncertainty but leaving investors focused on the country's deficit and debt.",
-  "durationSeconds": 60,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T00:18:30Z",
+  "narration": "Morning Brief for Sunday, December 20. Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned and warned that AI development is moving too quickly. Employers are increasingly paying a premium for senior software developers who can build and coordinate coding agents. In Malaysia, Al-Aqar Healthcare REIT completed a 650 million ringgit sukuk issuance. Every Malaysian is due to receive 100 ringgit in SARA assistance in February 2027, redeemable at FAMA farmers' markets. The New Pantai Expressway 2 project has reached 15 percent completion and is expected to be ready in October 2029. In Gaza, Israeli strikes killed eight people on Saturday, according to the Associated Press, while Israeli forces reinforced operations in the occupied West Bank.",
+  "durationSeconds": 48,
   "audioUrl": null,
   "stories": [
     {
       "category": "Tech/AI",
-      "title": "Nvidia asks AI cloud providers to screen downstream customers",
-      "summary": "Compliance documents reviewed by CNBC say Nvidia wants specialist AI cloud providers to vet companies accessing computing power through their customers, report suspected US export-control breaches and provide screening records on request. Providers expect extra checks to delay some chip shipments. (CNBC, Dec 18; reported by The Next Web)"
+      "title": "Google DeepMind interpretability lead resigns over AI development pace",
+      "summary": "Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned and warned that AI development is moving too quickly. (Dawn/Anadolu Agency, Dec 19)"
+    },
+    {
+      "category": "Tech/AI",
+      "title": "AI skills reshape software developer hiring and pay",
+      "summary": "Employers increasingly favour senior developers who can build and coordinate coding agents. UK job listings for senior engineers mentioning agentic AI offered median pay of £110,000, 57% above comparable listings without the requirement; overall software vacancies remain below 2022 levels. (Financial Times, Dec 20)"
     },
     {
       "category": "Business/Finance",
-      "title": "US stocks extend rebound for a third session",
-      "summary": "US stocks rose for a third consecutive session on Friday: the S&P 500 gained 1.5%, the Dow 1.2% and the Nasdaq 1.9%. The rally followed a volatile week for technology shares; Micron fell 6.2% despite beating earnings estimates as investors weighed demand and export-control risks. (AP, Dec 18)"
-    },
-    {
-      "category": "Business/Finance",
-      "title": "Bursa Malaysia ends 13-session losing streak",
-      "summary": "The FBM KLCI gained 4.84 points to close at 1,516.48 on Friday, helped by late buying in selected heavyweight stocks. Market breadth remained negative, with 461 decliners against 405 gainers. (Bernama, Dec 18)"
+      "title": "Al-'Aqar Healthcare REIT completes RM650 million sukuk issuance",
+      "summary": "Al-'Aqar Healthcare REIT, through its wholly owned special-purpose vehicle Al-'Aqar Capital, completed a RM650 million sukuk issuance. (Bernama/The Edge Malaysia, Dec 19)"
     },
     {
       "category": "Malaysia",
-      "title": "Malaysia raises national cyber threat level to Caution from December 24",
-      "summary": "The National Security Council will raise the National Cyber Threat Level from Moderate to Caution on Dec 24. NACSA will issue preparedness directives to National Critical Information Infrastructure operators, while the national cyber coordination centre steps up 24-hour monitoring and threat assessment. (MKN/Bernama, Dec 18)"
+      "title": "All Malaysians to receive RM100 SARA aid in February",
+      "summary": "The government will provide every Malaysian RM100 in Sumbangan Asas Rahmah assistance in February 2027, during Ramadan. The aid can be redeemed at FAMA farmers' markets. (The Star, Dec 19)"
+    },
+    {
+      "category": "Malaysia",
+      "title": "New Pantai Expressway 2 reaches 15% completion",
+      "summary": "The New Pantai Expressway 2 project is 15% complete and is expected to be finished in October 2029, according to Communications Minister Fahmi Fadzil. (Bernama, Dec 19)"
     },
     {
       "category": "Global",
-      "title": "Three merchant ships hit by drones in Romania's Black Sea waters",
-      "summary": "Three vessels bound for Danube ports were struck by drones on Dec 18. The captain of one ship remained missing, 13 other crew members were brought ashore and Romania scrambled six fighter jets after drones breached its airspace. (Reuters, Dec 18)"
-    },
-    {
-      "category": "Global",
-      "title": "France clears 2027 budget after government survives no-confidence votes",
-      "summary": "Prime Minister Sébastien Lecornu's government survived the final four no-confidence votes on Dec 18, completing parliamentary approval of President Emmanuel Macron's final budget. Investors gain short-term certainty, but France still faces pressure to reduce its deficit to 5% of GDP in 2027. (Reuters, Dec 18)"
+      "title": "Israeli strikes kill eight in Gaza as West Bank operations intensify",
+      "summary": "Israeli strikes killed eight people in Gaza on Dec 19, according to AP. Israel said it targeted militants; the report also described reinforced Israeli deployments and movement restrictions in the occupied West Bank. (Associated Press, Dec 20)"
     }
   ]
 }
