@@ -1,39 +1,59 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T00:18:30Z",
-  "narration": "Morning Brief for Sunday, December 20. Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned and warned that AI development is moving too quickly. Employers are increasingly paying a premium for senior software developers who can build and coordinate coding agents. In Malaysia, Al-Aqar Healthcare REIT completed a 650 million ringgit sukuk issuance. Every Malaysian is due to receive 100 ringgit in SARA assistance in February 2027, redeemable at FAMA farmers' markets. The New Pantai Expressway 2 project has reached 15 percent completion and is expected to be ready in October 2029. In Gaza, Israeli strikes killed eight people on Saturday, according to the Associated Press, while Israeli forces reinforced operations in the occupied West Bank.",
-  "durationSeconds": 48,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T00:16:35Z",
+  "narration": "Morning Brief for Monday, December 21. A second Google engineer has resigned over concerns about AI safety, adding to internal debate about the pace of development. Microsoft chief executive Satya Nadella urged AI developers to give cybersecurity professionals affordable early access to defensive tools. The US Senate has passed a bill aimed at tightening controls on advanced chip exports to China. In finance, lenders are reportedly imposing tougher terms on OpenAI, including shorter chip-backed loans, amid concerns about its creditworthiness and major computing commitments. No significant new NetSuite updates were verified. In Malaysia, the government is considering a single official phone prefix to help people identify genuine calls from enforcement agencies. Communications Minister Fahmi Fadzil said the banking system remains secure and no customer savings have been stolen through cyberattacks reported so far. Flood victims in Penang and Perak each exceeded one hundred. Globally, Ukraine said strikes involving more than twenty attacks damaged the railway section of the Crimean Bridge and halted transport links to occupied Crimea; Russia had not publicly commented on the claim. The US Senate failed to pass a defence bill estimated at one trillion dollars. In Beirut, a major Hezbollah supporters' rally was followed by a shooting that killed one person and wounded several; authorities arrested a suspect, but the motive remained unknown.",
+  "durationSeconds": 87,
   "audioUrl": null,
   "stories": [
     {
       "category": "Tech/AI",
-      "title": "Google DeepMind interpretability lead resigns over AI development pace",
-      "summary": "Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned and warned that AI development is moving too quickly. (Dawn/Anadolu Agency, Dec 19)"
+      "title": "Second Google engineer resigns over AI safety concerns",
+      "summary": "A second Google engineer has resigned over concerns about artificial intelligence safety, renewing scrutiny of the pace of AI development. (Associated Press, Dec 21)"
     },
     {
       "category": "Tech/AI",
-      "title": "AI skills reshape software developer hiring and pay",
-      "summary": "Employers increasingly favour senior developers who can build and coordinate coding agents. UK job listings for senior engineers mentioning agentic AI offered median pay of £110,000, 57% above comparable listings without the requirement; overall software vacancies remain below 2022 levels. (Financial Times, Dec 20)"
+      "title": "Microsoft CEO urges affordable AI access for cyber defenders",
+      "summary": "Satya Nadella urged AI developers to give cybersecurity professionals early access to affordable AI tools so defenders can identify and prevent attacks. (The Business Times, Dec 21)"
+    },
+    {
+      "category": "Tech/AI",
+      "title": "US Senate passes bill to tighten AI chip export controls to China",
+      "summary": "The US Senate passed legislation aimed at tightening controls on advanced chip exports to China amid scrutiny of Nvidia-related shipments. The bill's next legislative steps and final enactment remain pending. (Times of India, Dec 21)"
     },
     {
       "category": "Business/Finance",
-      "title": "Al-'Aqar Healthcare REIT completes RM650 million sukuk issuance",
-      "summary": "Al-'Aqar Healthcare REIT, through its wholly owned special-purpose vehicle Al-'Aqar Capital, completed a RM650 million sukuk issuance. (Bernama/The Edge Malaysia, Dec 19)"
+      "title": "Lenders reportedly impose tougher terms on OpenAI financing",
+      "summary": "Lenders are demanding tighter terms, including shorter chip-backed loans, amid concerns about OpenAI's creditworthiness and its ability to meet large computing commitments. (Financial Times, Dec 21)"
     },
     {
       "category": "Malaysia",
-      "title": "All Malaysians to receive RM100 SARA aid in February",
-      "summary": "The government will provide every Malaysian RM100 in Sumbangan Asas Rahmah assistance in February 2027, during Ramadan. The aid can be redeemed at FAMA farmers' markets. (The Star, Dec 19)"
+      "title": "Government studies single official phone prefix for agency calls",
+      "summary": "Communications Minister Fahmi Fadzil said the ministry and MCMC are studying a single official phone number or prefix to help the public distinguish genuine calls from enforcement agencies. (Bernama, Dec 21)"
     },
     {
       "category": "Malaysia",
-      "title": "New Pantai Expressway 2 reaches 15% completion",
-      "summary": "The New Pantai Expressway 2 project is 15% complete and is expected to be finished in October 2029, according to Communications Minister Fahmi Fadzil. (Bernama, Dec 19)"
+      "title": "Government says banking system remains secure after cyber incidents",
+      "summary": "Fahmi Fadzil said no theft of customer savings through reported cyberattacks had been recorded and that the banking system remained secure. (Bernama, Dec 21)"
+    },
+    {
+      "category": "Malaysia",
+      "title": "Flood victims in Penang and Perak each exceed 100",
+      "summary": "Bernama reported more than 100 flood victims in each of Penang and Perak as of its Dec 21 update. (Bernama, Dec 21)"
     },
     {
       "category": "Global",
-      "title": "Israeli strikes kill eight in Gaza as West Bank operations intensify",
-      "summary": "Israeli strikes killed eight people in Gaza on Dec 19, according to AP. Israel said it targeted militants; the report also described reinforced Israeli deployments and movement restrictions in the occupied West Bank. (Associated Press, Dec 20)"
+      "title": "Ukraine says strikes halt transport across Crimean Bridge",
+      "summary": "Ukraine's General Staff said an operation involving more than 20 strikes damaged the bridge's railway section and halted transport links to occupied Crimea. The claims had not been independently verified and Russia had not publicly commented. (Reuters, Dec 20)"
+    },
+    {
+      "category": "Global",
+      "title": "US Senate fails to pass one-trillion-dollar defence bill",
+      "summary": "A US defence bill estimated at US$1 trillion failed to pass the Senate despite a last-minute Republican push. (ABC News Australia, Dec 20)"
+    },
+    {
+      "category": "Global",
+      "title": "Shooting follows major Hezbollah rally in Beirut",
+      "summary": "After a large Hezbollah supporters' protest, a gunman fired on people returning home in Beirut's Cola neighbourhood, killing one and wounding several. The military arrested the shooter; identity and motive were not established. (Associated Press, Dec 21)"
     }
   ]
 }
