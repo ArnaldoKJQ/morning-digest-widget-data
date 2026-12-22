@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "generatedAt": "2026-12-22T00:12:43Z",
-  "narration": "Morning Brief for Tuesday, December 22. Taiwan has launched a locally hosted AI platform for government and regulated industries, combining domestic computing, models and governance controls. Indian IT services firms face growing AI-driven price pressure, with some renewals discounted by ten to fifteen percent and large-deal activity weakening. The US House unanimously passed a package tightening oversight and tracking of advanced AI chip exports; it still requires further action before becoming law. Wall Street extended its rally for a fourth session, with the S and P 500 up seven-tenths of a percent on Monday. NetSuite customers using older RAVI SuiteApp versions should act before December 23: Oracle says older versions dependent on Ext JS may lose affected features when the library becomes unavailable. In Malaysia, UMNO's Supreme Council rejected all Cabinet positions and reaffirmed its decision to withdraw support from the unity government. NATO allies have deployed anti-drone equipment to Romania following recent attacks on merchant ships in or near Romanian Black Sea waters.",
+  "narration": "Morning Brief for Tuesday, December 22. Taiwan has launched a locally hosted AI platform for government and regulated industries, combining domestic computing, models and governance controls. Indian IT services firms face growing AI-driven price pressure, with some renewals discounted by ten to fifteen percent and large-deal activity weakening. The US House unanimously passed a package tightening oversight and tracking of advanced AI chip exports; the Senate had already approved the measures, and the package now awaits presidential action. Wall Street extended its rally for a fourth session, with the S and P 500 up seven-tenths of a percent on Monday. NetSuite customers using older RAVI SuiteApp versions should act before December 23: Oracle says older versions dependent on Ext JS may lose affected features when the library becomes unavailable. In Malaysia, UMNO's Supreme Council rejected all Cabinet positions and reaffirmed its decision to withdraw support from the unity government. NATO allies have deployed anti-drone equipment to Romania following recent attacks on merchant ships in or near Romanian Black Sea waters.",
   "durationSeconds": 66,
   "audioUrl": null,
   "stories": [
@@ -18,7 +18,7 @@
     {
       "category": "Tech/AI",
       "title": "US House unanimously passes tougher AI chip export-control package",
-      "summary": "The House passed the package 331–0, adding congressional oversight and chip-tracking measures aimed at deterring smuggling and tightening controls on advanced chip and chipmaking-equipment exports. The measures still require completion of the legislative process and presidential action. (The Guardian, Dec 21)"
+      "summary": "The House passed the package 331–0; the Senate had already approved the measures. They add congressional oversight and chip-tracking measures aimed at deterring smuggling and tightening controls on advanced chip and chipmaking-equipment exports. The package awaits presidential action. (The Guardian, Dec 21)"
     },
     {
       "category": "Business/Finance",
