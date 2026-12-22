@@ -1,59 +1,44 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:16:35Z",
-  "narration": "Morning Brief for Monday, December 21. A second Google engineer has resigned over concerns about AI safety, adding to internal debate about the pace of development. Microsoft chief executive Satya Nadella urged AI developers to give cybersecurity professionals affordable early access to defensive tools. The US Senate has passed a bill aimed at tightening controls on advanced chip exports to China. In finance, lenders are reportedly imposing tougher terms on OpenAI, including shorter chip-backed loans, amid concerns about its creditworthiness and major computing commitments. No significant new NetSuite updates were verified. In Malaysia, the government is considering a single official phone prefix to help people identify genuine calls from enforcement agencies. Communications Minister Fahmi Fadzil said the banking system remains secure and no customer savings have been stolen through cyberattacks reported so far. Flood victims in Penang and Perak each exceeded one hundred. Globally, Ukraine said strikes involving more than twenty attacks damaged the railway section of the Crimean Bridge and halted transport links to occupied Crimea; Russia had not publicly commented on the claim. The US Senate failed to pass a defence bill estimated at one trillion dollars. In Beirut, a major Hezbollah supporters' rally was followed by a shooting that killed one person and wounded several; authorities arrested a suspect, but the motive remained unknown.",
-  "durationSeconds": 87,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T00:12:43Z",
+  "narration": "Morning Brief for Tuesday, December 22. Taiwan has launched a locally hosted AI platform for government and regulated industries, combining domestic computing, models and governance controls. Indian IT services firms face growing AI-driven price pressure, with some renewals discounted by ten to fifteen percent and large-deal activity weakening. The US House unanimously passed a package tightening oversight and tracking of advanced AI chip exports; it still requires further action before becoming law. Wall Street extended its rally for a fourth session, with the S and P 500 up seven-tenths of a percent on Monday. NetSuite customers using older RAVI SuiteApp versions should act before December 23: Oracle says older versions dependent on Ext JS may lose affected features when the library becomes unavailable. In Malaysia, UMNO's Supreme Council rejected all Cabinet positions and reaffirmed its decision to withdraw support from the unity government. NATO allies have deployed anti-drone equipment to Romania following recent attacks on merchant ships in or near Romanian Black Sea waters.",
+  "durationSeconds": 66,
   "audioUrl": null,
   "stories": [
     {
       "category": "Tech/AI",
-      "title": "Second Google engineer resigns over AI safety concerns",
-      "summary": "A second Google engineer has resigned over concerns about artificial intelligence safety, renewing scrutiny of the pace of AI development. (Associated Press, Dec 21)"
+      "title": "Taiwan launches sovereign AI platform for government and regulated industries",
+      "summary": "WiAdvance launched WiMaaS, a Taiwan-hosted platform combining domestic computing resources, AI models, governance, token metering and local support. It is designed for government and regulated sectors including finance and healthcare; its financial-sector system is used by 20 major banks. (Taipei Times, Dec 22)"
     },
     {
       "category": "Tech/AI",
-      "title": "Microsoft CEO urges affordable AI access for cyber defenders",
-      "summary": "Satya Nadella urged AI developers to give cybersecurity professionals early access to affordable AI tools so defenders can identify and prevent attacks. (The Business Times, Dec 21)"
+      "title": "AI pricing pressure squeezes Indian IT services firms",
+      "summary": "AI-led productivity gains are pushing clients to demand lower renewal prices and smaller deals. Industry estimates cited by Business Standard put many renewals at flat rates or discounts of 10–15%, with large-deal activity estimated to have contracted 60–70%. (Business Standard, Dec 22)"
     },
     {
       "category": "Tech/AI",
-      "title": "US Senate passes bill to tighten AI chip export controls to China",
-      "summary": "The US Senate passed legislation aimed at tightening controls on advanced chip exports to China amid scrutiny of Nvidia-related shipments. The bill's next legislative steps and final enactment remain pending. (Times of India, Dec 21)"
+      "title": "US House unanimously passes tougher AI chip export-control package",
+      "summary": "The House passed the package 331–0, adding congressional oversight and chip-tracking measures aimed at deterring smuggling and tightening controls on advanced chip and chipmaking-equipment exports. The measures still require completion of the legislative process and presidential action. (The Guardian, Dec 21)"
     },
     {
       "category": "Business/Finance",
-      "title": "Lenders reportedly impose tougher terms on OpenAI financing",
-      "summary": "Lenders are demanding tighter terms, including shorter chip-backed loans, amid concerns about OpenAI's creditworthiness and its ability to meet large computing commitments. (Financial Times, Dec 21)"
+      "title": "Wall Street extends rally to a fourth session",
+      "summary": "US shares advanced for a fourth consecutive session on Monday, with the S&P 500 up 0.7%, Dow up 0.5% and Nasdaq up 0.5% in early market snapshots reported by ABC. (ABC News Australia, Dec 22)"
+    },
+    {
+      "category": "NetSuite",
+      "title": "Older NetSuite RAVI versions face Ext JS cutoff on December 23",
+      "summary": "Oracle warns that older RAVI SuiteApp versions depending on Ext JS may lose features relying on the library when it becomes unavailable on Dec 23, 2026. Customers should update to the version that addressed the dependency in August 2026, or save needed data and uninstall RAVI if no longer used; uninstalling can delete SuiteApp data. (Oracle NetSuite Community, Dec 19)"
     },
     {
       "category": "Malaysia",
-      "title": "Government studies single official phone prefix for agency calls",
-      "summary": "Communications Minister Fahmi Fadzil said the ministry and MCMC are studying a single official phone number or prefix to help the public distinguish genuine calls from enforcement agencies. (Bernama, Dec 21)"
-    },
-    {
-      "category": "Malaysia",
-      "title": "Government says banking system remains secure after cyber incidents",
-      "summary": "Fahmi Fadzil said no theft of customer savings through reported cyberattacks had been recorded and that the banking system remained secure. (Bernama, Dec 21)"
-    },
-    {
-      "category": "Malaysia",
-      "title": "Flood victims in Penang and Perak each exceed 100",
-      "summary": "Bernama reported more than 100 flood victims in each of Penang and Perak as of its Dec 21 update. (Bernama, Dec 21)"
+      "title": "UMNO rejects all Cabinet positions and maintains withdrawal from unity government",
+      "summary": "UMNO's Supreme Council unanimously rejected any Cabinet post, including the deputy prime minister position, and reaffirmed its decision to withdraw support from Anwar Ibrahim's unity government. This followed the previous day's Cabinet reshuffle announcement. (Bernama, Dec 22)"
     },
     {
       "category": "Global",
-      "title": "Ukraine says strikes halt transport across Crimean Bridge",
-      "summary": "Ukraine's General Staff said an operation involving more than 20 strikes damaged the bridge's railway section and halted transport links to occupied Crimea. The claims had not been independently verified and Russia had not publicly commented. (Reuters, Dec 20)"
-    },
-    {
-      "category": "Global",
-      "title": "US Senate fails to pass one-trillion-dollar defence bill",
-      "summary": "A US defence bill estimated at US$1 trillion failed to pass the Senate despite a last-minute Republican push. (ABC News Australia, Dec 20)"
-    },
-    {
-      "category": "Global",
-      "title": "Shooting follows major Hezbollah rally in Beirut",
-      "summary": "After a large Hezbollah supporters' protest, a gunman fired on people returning home in Beirut's Cola neighbourhood, killing one and wounding several. The military arrested the shooter; identity and motive were not established. (Associated Press, Dec 21)"
+      "title": "NATO allies deploy anti-drone equipment to Romania after Black Sea ship attacks",
+      "summary": "NATO allies have deployed anti-drone systems to Romania following a series of deadly drone strikes on merchant vessels in or near Romanian territorial waters, according to a government source. (Reuters, carried by The Star, Dec 22)"
     }
   ]
 }
