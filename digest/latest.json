@@ -1,44 +1,39 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T00:13:21Z",
-  "narration": "Morning Brief for Thursday, December 24. Cloudflare says calls to its cyber incident response team have risen 3,000 percent since December 1 as attackers use autonomous AI tools, including against government targets and exposed development systems. President Trump says he favours restricting only the most advanced AI chips to China and warned Congress's export-control bill could trigger a major trade conflict; he has not yet decided whether to sign or veto it. US stocks rose Wednesday despite November inflation of 3.8 percent year on year, while core inflation reached 3.4 percent and third-quarter growth was confirmed at 4.3 percent. In Malaysia, Sarawak has suspended electronic payments for government services from today for security upgrades; cash and cheques remain available at participating counters. Kelantan retailers must use eCOSS for packet cooking oil from January 1, with buyers using mobile phones. Russia and Ukraine have begun a 48-hour Christmas ceasefire after Russian attacks killed at least 20 people across Ukraine. Myanmar's military also announced a pause in offensive operations through December 26.",
-  "durationSeconds": 63,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T00:12:53Z",
+  "narration": "Morning Brief for Friday, December 25. US President Donald Trump says he will sign the congressional bill tightening controls on advanced AI chip exports to China, reversing earlier uncertainty about whether he would veto it. New York has extended its temporary restrictions on large data centres by six months and expanded local approval, public-hearing and renewable-energy requirements. AI coding agents are changing software engineering work, shifting developers toward directing agents, testing generated code and making product decisions. Wall Street ended its shortened Christmas Eve session higher after the United States and China extended their tariff truce by six months, through July 10, 2027. In Malaysia, several banks have temporarily suspended or restricted web banking as they strengthen cybersecurity; Maybank2u personal web access is scheduled to remain unavailable until 8am on December 26, while mobile and alternative channels remain available at participating banks. The United Nations General Assembly appointed Catherine Pollard of Guyana as caretaker Secretary-General from January 1 to February 28, 2027, making her the first woman to lead the organisation.",
+  "durationSeconds": 53,
   "audioUrl": null,
   "stories": [
     {
       "category": "Tech/AI",
-      "title": "Cloudflare reports 3,000% rise in AI-enabled cyber incident response calls",
-      "summary": "Cloudflare's REACT incident-response unit has received 3,000% more calls since December 1. The company says threat actors, including nation-state groups, are using autonomous AI frameworks to accelerate attacks, often targeting exposed staging, development and test systems. (Cloudflare, Dec 22)"
+      "title": "Trump says he will sign bill tightening advanced AI chip exports to China",
+      "summary": "President Donald Trump told NBC News on December 24 that he will sign the export-control bill passed unanimously by Congress, reversing earlier uncertainty over a possible veto. The measure tightens controls and adds congressional oversight of advanced chip exports to China; Beijing has warned of possible countermeasures. (AI Early Edition, Dec 24)"
     },
     {
       "category": "Tech/AI",
-      "title": "Trump signals preference for limiting only top-tier AI chips to China",
-      "summary": "President Donald Trump told the Wall Street Journal that the US should restrict Nvidia's most advanced chips while allowing sales of less capable models to China, warning the congressional export-control bill could trigger a major trade conflict. The bill has reached him for action; he has not announced whether he will sign or veto it. (Reuters, Dec 23)"
+      "title": "New York extends large data-centre restrictions and adds tougher conditions",
+      "summary": "New York Governor Kathy Hochul signed a revised law extending the temporary moratorium on qualifying large data-centre projects by six months, through late 2027. The law expands public-notice and hearing requirements, bars state and local tax breaks for covered projects, and sets renewable-energy requirements for facilities of at least 20 megawatts. (New York Post, Dec 24)"
+    },
+    {
+      "category": "Tech/AI",
+      "title": "AI coding agents shift software engineers from writing code to supervising systems",
+      "summary": "AI agents are increasingly generating and testing large volumes of code, shifting developers toward directing agents, reviewing output and making product decisions. Engineers and employers still report limits around reliability, legacy systems and the human judgement needed to build useful software. (MarketWatch, Dec 25)"
     },
     {
       "category": "Business/Finance",
-      "title": "US stocks rise despite hotter-than-expected inflation",
-      "summary": "Wall Street ended higher on Wednesday: Dow +0.7%, S&P 500 +0.8% and Nasdaq +1.1%. US November PCE inflation was 3.8% year on year and core PCE 3.4%; third-quarter GDP growth was confirmed at an annualised 4.3%, while markets priced in an increased chance of a January Fed rate rise. (Free Malaysia Today/AFP, Dec 24)"
+      "title": "US and China extend tariff truce by six months as Wall Street rises",
+      "summary": "Washington and Beijing extended their tariff-capping trade agreement through July 10, 2027. In a shortened Christmas Eve session, the Dow rose 0.86% to 50,539.15, the S&P 500 gained 0.71% to 7,430.92 and the Nasdaq advanced 0.63%; chip-export restrictions remain a source of tension. (Reuters, Dec 24)"
     },
     {
       "category": "Malaysia",
-      "title": "Sarawak suspends electronic payments for government services from Dec 24",
-      "summary": "Sarawak has temporarily suspended card, FPX and S Pay Global payments through affected government portals, apps, kiosks and counters while security upgrades are carried out. Government services remain open; cash or cheques can be used at participating counters. S Pay Global merchant transactions continue, but DuitNow QR is temporarily unavailable. (UKAS/The Star, Dec 23)"
-    },
-    {
-      "category": "Malaysia",
-      "title": "Kelantan requires packet cooking-oil retailers to use eCOSS from Jan 1",
-      "summary": "All packet cooking-oil retailers in Kelantan must use the eCOSS subsidy-control system from January 1, 2027, and buyers must access it by mobile phone. The purchase limit remains three packets per transaction; KPDN says it will begin with education before taking action against repeated non-compliance. (Bernama, Dec 23)"
+      "title": "Several Malaysian banks restrict web banking amid heightened cyber precautions",
+      "summary": "Several banks have temporarily suspended or restricted internet-banking websites while strengthening safeguards. Maybank2u personal web banking is scheduled to remain unavailable until 8am on Dec 26; customers can use the MAE app and self-service machines, while other banks have provided their own alternative channels. Bank Negara says the financial system remains sound. (The Star, Dec 25)"
     },
     {
       "category": "Global",
-      "title": "Russia and Ukraine begin 48-hour Christmas ceasefire after deadly strikes",
-      "summary": "The first holiday truce began on Dec 23/24 after Russian missile and drone attacks killed at least 20 people and injured dozens across Ukraine. Both governments say they will observe the pause through Dec 26, while Ukraine has offered to extend a ceasefire beyond January 8. (Reuters, Dec 23)"
-    },
-    {
-      "category": "Global",
-      "title": "Myanmar military announces Christmas pause in offensive operations",
-      "summary": "Myanmar's military-backed leader Min Aung Hlaing announced a halt to offensive operations from Dec 24 to 26 so Christian ethnic communities can celebrate Christmas. The military says actions it considers self-defence are excluded, so the announcement is not a nationwide ceasefire. (Reuters, Dec 23)"
+      "title": "Catherine Pollard appointed first woman to lead the United Nations",
+      "summary": "The UN General Assembly appointed Guyanese diplomat Catherine Pollard as caretaker Secretary-General from Jan 1 to Feb 28, 2027, after the Security Council could not agree on a permanent successor to António Guterres. Pollard will oversee the organisation during the interim while the selection process continues. (United Nations, Dec 24)"
     }
   ]
 }
