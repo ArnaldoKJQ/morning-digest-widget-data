@@ -1,39 +1,44 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T00:12:53Z",
-  "narration": "Morning Brief for Friday, December 25. US President Donald Trump says he will sign the congressional bill tightening controls on advanced AI chip exports to China, reversing earlier uncertainty about whether he would veto it. New York has extended its temporary restrictions on large data centres by six months and expanded local approval, public-hearing and renewable-energy requirements. AI coding agents are changing software engineering work, shifting developers toward directing agents, testing generated code and making product decisions. Wall Street ended its shortened Christmas Eve session higher after the United States and China extended their tariff truce by six months, through July 10, 2027. In Malaysia, several banks have temporarily suspended or restricted web banking as they strengthen cybersecurity; Maybank2u personal web access is scheduled to remain unavailable until 8am on December 26, while mobile and alternative channels remain available at participating banks. The United Nations General Assembly appointed Catherine Pollard of Guyana as caretaker Secretary-General from January 1 to February 28, 2027, making her the first woman to lead the organisation.",
-  "durationSeconds": 53,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T00:16:33Z",
+  "narration": "Morning Brief for Saturday, December 26. PaperCut says internet-facing NG and MF print servers are being targeted in AI-assisted attacks. It plans security fixes for December 29 and advises administrators to block public internet access and check for compromise now. A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands and barred use of recordings of Dutch residents for AI training; daily fines begin January 18. Asian shares fell in thin post-Christmas trading, with Japan's Nikkei down 0.6% and Shanghai's index down 0.8%. In Malaysia, flood forecasting authorities warn of possible flooding in low-lying parts of Kuantan through December 28, while continuous rain is forecast for Terengganu. Russia and Ukraine's 48-hour Christmas truce ended without major long-range strikes, but both sides accused each other of violations. Finland says an object shot down in its airspace was highly likely a Russian cruise missile, and reported a separate suspected airspace incursion. In southern Nigeria, a Christmas charity-event stampede killed at least 19 people and injured 12.",
+  "durationSeconds": 57,
   "audioUrl": null,
   "stories": [
     {
       "category": "Tech/AI",
-      "title": "Trump says he will sign bill tightening advanced AI chip exports to China",
-      "summary": "President Donald Trump told NBC News on December 24 that he will sign the export-control bill passed unanimously by Congress, reversing earlier uncertainty over a possible veto. The measure tightens controls and adds congressional oversight of advanced chip exports to China; Beijing has warned of possible countermeasures. (AI Early Edition, Dec 24)"
+      "title": "PaperCut warns of AI-assisted attacks on internet-facing print servers",
+      "summary": "PaperCut says attackers are exploiting complex, AI-generated multi-step attack chains against internet-accessible PaperCut NG and MF servers. Security releases 26.0.8 and 25.0.15 are scheduled for 29 December at 10:00 a.m. AEDT (28 December, 23:00 UTC); administrators should block internet access, check for compromise and prepare to update. (PaperCut, 24 Dec)"
     },
     {
       "category": "Tech/AI",
-      "title": "New York extends large data-centre restrictions and adds tougher conditions",
-      "summary": "New York Governor Kathy Hochul signed a revised law extending the temporary moratorium on qualifying large data-centre projects by six months, through late 2027. The law expands public-notice and hearing requirements, bars state and local tax breaks for covered projects, and sets renewable-energy requirements for facilities of at least 20 megawatts. (New York Post, Dec 24)"
-    },
-    {
-      "category": "Tech/AI",
-      "title": "AI coding agents shift software engineers from writing code to supervising systems",
-      "summary": "AI agents are increasingly generating and testing large volumes of code, shifting developers toward directing agents, reviewing output and making product decisions. Engineers and employers still report limits around reliability, legacy systems and the human judgement needed to build useful software. (MarketWatch, Dec 25)"
+      "title": "Dutch court orders Meta to halt smart-glasses sales over privacy risks",
+      "summary": "An Amsterdam court ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands and barred it from processing recordings of Dutch residents or using them to train AI models. Non-compliance from 18 January 2027 can trigger fines of €100,000 per day, capped at €10 million; Meta says it will appeal. (Amsterdam District Court, 24 Dec)"
     },
     {
       "category": "Business/Finance",
-      "title": "US and China extend tariff truce by six months as Wall Street rises",
-      "summary": "Washington and Beijing extended their tariff-capping trade agreement through July 10, 2027. In a shortened Christmas Eve session, the Dow rose 0.86% to 50,539.15, the S&P 500 gained 0.71% to 7,430.92 and the Nasdaq advanced 0.63%; chip-export restrictions remain a source of tension. (Reuters, Dec 24)"
+      "title": "Asian shares slip in thin post-Christmas trading",
+      "summary": "Japan's Nikkei fell 0.6% and China's Shanghai Composite lost 0.8% on Friday as investors weighed the US-China trade truce extension against tighter US chip-export controls. Most regional markets were closed for Christmas, leaving trading volumes subdued. (Associated Press, 26 Dec)"
     },
     {
       "category": "Malaysia",
-      "title": "Several Malaysian banks restrict web banking amid heightened cyber precautions",
-      "summary": "Several banks have temporarily suspended or restricted internet-banking websites while strengthening safeguards. Maybank2u personal web banking is scheduled to remain unavailable until 8am on Dec 26; customers can use the MAE app and self-service machines, while other banks have provided their own alternative channels. Bank Negara says the financial system remains sound. (The Star, Dec 25)"
+      "title": "Kuantan placed on flood watch as east-coast rain forecast continues",
+      "summary": "Malaysia's National Flood Forecasting and Warning Centre warned of possible flooding in low-lying and flood-prone parts of Kuantan from 26 to 28 December. MetMalaysia's continuous-rain alert covers Terengganu and Kuantan for 26–27 December; residents should follow official flood and road updates. (PRABN / MetMalaysia, 26 Dec)"
     },
     {
       "category": "Global",
-      "title": "Catherine Pollard appointed first woman to lead the United Nations",
-      "summary": "The UN General Assembly appointed Guyanese diplomat Catherine Pollard as caretaker Secretary-General from Jan 1 to Feb 28, 2027, after the Security Council could not agree on a permanent successor to António Guterres. Pollard will oversee the organisation during the interim while the selection process continues. (United Nations, Dec 24)"
+      "title": "Russia-Ukraine Christmas truce ends without major long-range strikes",
+      "summary": "The 48-hour Christmas pause ended on 25 December without major long-range attacks, according to US European Command, but both sides reported violations and accused each other of breaching the truce. Moscow rejected calls to extend the pause beyond the agreed schedule. (The Guardian, 25 Dec)"
+    },
+    {
+      "category": "Global",
+      "title": "Finland says downed object was highly likely a Russian cruise missile",
+      "summary": "President Alexander Stubb said the object shot down in Finnish airspace was highly likely an explosive-carrying Russian Kh-101 cruise missile. Finland said a separate suspected Russian military-aircraft airspace violation was being investigated; Stubb said there was no evidence the missile incident deliberately targeted Finland. (Reuters, 26 Dec)"
+    },
+    {
+      "category": "Global",
+      "title": "Christmas charity-event stampede kills 19 in southern Nigeria",
+      "summary": "At least 19 people died and 12 were injured in a crowd crush in Calabar as people gathered expecting food distribution. Police said the cause remained under investigation; reports indicated false information about a rice handout had drawn the crowd. (Associated Press, 25 Dec)"
     }
   ]
 }
